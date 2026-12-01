@@ -817,13 +817,17 @@
   {
     "text": "kopi pertama pagi ini rasanya kayak bonus kehidupan. kopi kedua mulai ada rasa bersalah",
     "publishAt": "2026-12-01T09:16:00+07:00",
-    "status": "pending"
+    "status": "skipped",
+    "skippedAt": "2026-12-01T14:20:47.382Z"
   },
   {
     "text": "game yang bagus itu yang bikin lo mikir \"sekali lagi aja\" sampe lupa tidur. iya gue tau itu juga masalahnya",
     "publishAt": "2026-12-01T20:16:00+07:00",
     "topic": "Gaming",
-    "status": "pending"
+    "status": "posted",
+    "postedAt": "2026-12-01T14:20:57.376Z",
+    "threadsId": "18504948508101424",
+    "permalink": "https://www.threads.com/@the.grindora/post/DgaLljfG7NX"
   },
   {
     "text": "kalo kalian punya waktu kosong 3 jam hari ini, bakal dipake buat apa? gue tebak rebahan, gue juga",
