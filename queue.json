@@ -832,7 +832,9 @@
   {
     "text": "kalo kalian punya waktu kosong 3 jam hari ini, bakal dipake buat apa? gue tebak rebahan, gue juga",
     "publishAt": "2026-12-02T08:31:00+07:00",
-    "status": "pending"
+    "status": "pending",
+    "attempts": 1,
+    "lastError": "The requested resource does not exist"
   },
   {
     "text": "laptop gue panas banget pas render. gue nyalain kipas kecil dan berdoa. teknologi dan spiritualitas jalan bareng",
