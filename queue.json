@@ -832,25 +832,31 @@
   {
     "text": "kalo kalian punya waktu kosong 3 jam hari ini, bakal dipake buat apa? gue tebak rebahan, gue juga",
     "publishAt": "2026-12-02T08:31:00+07:00",
-    "status": "pending",
+    "status": "skipped",
     "attempts": 1,
-    "lastError": "The requested resource does not exist"
+    "lastError": "The requested resource does not exist",
+    "skippedAt": "2026-12-03T15:18:27.376Z"
   },
   {
     "text": "laptop gue panas banget pas render. gue nyalain kipas kecil dan berdoa. teknologi dan spiritualitas jalan bareng",
     "publishAt": "2026-12-02T19:12:00+07:00",
-    "status": "pending"
+    "status": "skipped",
+    "skippedAt": "2026-12-03T15:18:27.376Z"
   },
   {
     "text": "yang sering dilupakan: istirahat itu bukan buang waktu. kalo mesin aja butuh didinginkan, manusia juga",
     "publishAt": "2026-12-03T09:48:00+07:00",
-    "status": "pending"
+    "status": "skipped",
+    "skippedAt": "2026-12-03T15:18:27.376Z"
   },
   {
     "text": "kalo duit dari game incremental bisa ditukar duit beneran, sebelah gue udah elon musk sekarang. realitanya gue masih mikirin harga paket data 😭",
     "publishAt": "2026-12-03T20:02:00+07:00",
     "topic": "Gaming",
-    "status": "pending"
+    "status": "posted",
+    "postedAt": "2026-12-03T15:18:33.279Z",
+    "threadsId": "17916016371574269",
+    "permalink": "https://www.threads.com/@the.grindora/post/DgfbxpNFvZY"
   },
   {
     "text": "pagi ini gue nyoba jalan kaki sebentar. rasanya kayak reset otak. harusnya gue lakuin tiap hari, tapi besok nunggu mood",
