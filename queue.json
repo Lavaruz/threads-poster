@@ -957,12 +957,16 @@
   {
     "text": "kenapa ya kita sering lebih semangat ngomongin rencana besar daripada ngerjain langkah pertama?",
     "publishAt": "2026-12-10T09:31:00+07:00",
-    "status": "pending"
+    "status": "skipped",
+    "skippedAt": "2026-12-10T14:51:43.033Z"
   },
   {
     "text": "thumbnail gue sering gue kerjain jam 3 pagi. paginya liat lagi, kok bisa seaneh ini. tapi anehnya malah ngerti kenapa orang klik",
     "publishAt": "2026-12-10T19:34:00+07:00",
-    "status": "pending"
+    "status": "posted",
+    "postedAt": "2026-12-10T14:51:51.868Z",
+    "threadsId": "18136685170684036",
+    "permalink": "https://www.threads.com/@the.grindora/post/DgxaR87INiq"
   },
   {
     "text": "gue baru nyadar kalo pas pagi, suara kipas laptop itu menenangkan. kayak backsound kerja yang setia",
