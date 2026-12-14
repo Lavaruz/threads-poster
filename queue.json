@@ -1008,12 +1008,16 @@
   {
     "text": "tips buat senin lebih ringan: siapin baju, siapin kerjaan kecil, dan tidur cukup. gue baru ngerjain satu dari tiga",
     "publishAt": "2026-12-13T20:23:00+07:00",
-    "status": "pending"
+    "status": "skipped",
+    "skippedAt": "2026-12-14T02:39:36.790Z"
   },
   {
     "text": "tadi pagi niat bangun jam 6. bangun jam 9. tapi tenang, alasannya sah: semalem ngerjain \"satu upgrade lagi\"",
     "publishAt": "2026-12-14T08:36:00+07:00",
-    "status": "pending"
+    "status": "posted",
+    "postedAt": "2026-12-14T02:39:46.451Z",
+    "threadsId": "17980223121167340",
+    "permalink": "https://www.threads.com/@the.grindora/post/Dg6ZrVxm28D"
   },
   {
     "text": "ada yang lagi nyoba kebiasaan baru minggu ini? gue lagi nyoba minum air putih lebih banyak, hari kedua udah goyah",
