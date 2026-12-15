@@ -1030,12 +1030,16 @@
   {
     "text": "pagi ini sinyal lancar, listrik aman, kopi pas. kayaknya semesta lagi baik sama gue. jangan sampai gue jinx",
     "publishAt": "2026-12-15T10:06:00+07:00",
-    "status": "pending"
+    "status": "skipped",
+    "skippedAt": "2026-12-15T18:22:46.013Z"
   },
   {
     "text": "hot take: kebanyakan orang nonton konten bukan karena butuh info, tapi butuh temen ngobrol. makanya gaya ngomong lebih penting dari editan",
     "publishAt": "2026-12-15T19:27:00+07:00",
-    "status": "pending"
+    "status": "posted",
+    "postedAt": "2026-12-15T18:22:54.045Z",
+    "threadsId": "18671281414054445",
+    "permalink": "https://www.threads.com/@the.grindora/post/Dg-qaF2Gm8Q"
   },
   {
     "text": "ada yang punya kebiasaan aneh pas lagi fokus kerja? gue suka ngomong sendiri kayak lagi ngejelasin ke penonton imajiner",
